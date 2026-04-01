@@ -1,0 +1,35 @@
+{
+  "name": "min-agent-core-cdk",
+  "version": "1.0.0",
+  "description": "Minimal Agent Core CDK Stack",
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "cdk": "cdk",
+    "deploy": "cdk deploy",
+    "destroy": "cdk destroy"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.4.0",
+    "@types/node": "18.14.6",
+    "aws-cdk": "^2.1029.3",
+    "esbuild": "^0.27.4",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.0.5",
+    "ts-node": "^10.9.1",
+    "typescript": "~4.9.5"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agentcore-control": "^3.0.0",
+    "@aws-sdk/client-s3vectors": "^3.0.0",
+    "aws-cdk-lib": "^2.216.0",
+    "constructs": "^10.0.0",
+    "deploy-time-build": "^0.3.48"
+  },
+  "overrides": {
+    "minimatch": ">=9.0.7",
+    "fast-xml-parser": ">=5.5.8"
+  }
+}
