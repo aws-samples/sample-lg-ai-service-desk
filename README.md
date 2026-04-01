@@ -2,6 +2,12 @@
 
 A municipal service desk support system that runs Strands Agent on AWS Bedrock Agent Core. It responds to citizen inquiries while automatically generating certificate issuance application forms.
 
+[日本語のREADMEはこちら](./README.ja.md)
+
+![answer question](./docs/images/question.png)
+![issue certificate](./docs/images/certificate-issue.png)
+![certificate](./docs/images/certificate.png)
+
 ## Overview
 
 This is a sample implementation of the **Aoba City Service Desk Agent**. An AI agent supports municipal service desk operations and provides the following features:

@@ -2,6 +2,12 @@
 
 AWS Bedrock Agent Core 上で Strands Agent を実行する自治体窓口業務支援システムです。住民からの問い合わせに対応しながら、証明書交付申請書を自動生成します。
 
+[English README is here.](./README.md)
+
+![質問応答](./docs/images/question.png)
+![証明書の発行](./docs/images/certificate-issue.png)
+![証明書](./docs/images/certificate.png)
+
 ## 概要
 
 **あおば市窓口エージェント**のサンプル実装です。AIエージェントが自治体の窓口業務を支援し、以下の機能を提供します：
