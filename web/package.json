@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@aws-amplify/ui-react": "^6.12.1",
+    "@aws-amplify/ui-react": "^6.15.3",
     "@aws-sdk/client-bedrock-agentcore": "^3.896.0",
     "@aws-sdk/client-cognito-identity": "^3.454.0",
     "@aws-sdk/client-dynamodb": "^3.454.0",
